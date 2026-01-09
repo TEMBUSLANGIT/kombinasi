@@ -1,0 +1,14 @@
+# Mengabaikan file HTML sampah dari browser HP
+*.html
+
+# Mengabaikan folder cache Python
+__pycache__/
+*.pyc
+
+# Mengabaikan file log
+*.log
+
+# Mengabaikan folder metadata sistem
+.DS_Store
+.idea/
+.vscode/
